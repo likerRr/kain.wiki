@@ -1,6 +1,6 @@
 Kain adds some additional methods to plugin context:
 
-1. [`menu`]()
+1. [`menu`](https://github.com/likerRr/kain/wiki/Menu)
 2. [`commander`]()
 
 ```javascript
