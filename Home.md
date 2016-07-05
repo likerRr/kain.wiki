@@ -1,0 +1,16 @@
+## About
+
+Kain provides useful features to make developing of plugins more comfortable and allows skips boring bootstraps. 
+
+## Under the hood
+
+Kain wraps exported by plugin function by itself. Then it patches most used hooks like `search` and adds additional behavior to it. Sometimes it changes passed arguments providing extended way for doing usual things.
+
+## Start
+
+To start exploring Kain's features follow the list below and read the docs and see provided examples.
+
+1. [Bootstrapping]()
+2. [Plugin context]()
+3. [Menu]()
+4. [Commands]()
