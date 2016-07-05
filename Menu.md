@@ -45,3 +45,4 @@ module.exports = kainBootstrap(pluginContext => {
   return {startup, search};
 });
 ```
+
