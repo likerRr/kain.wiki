@@ -1,6 +1,6 @@
-Menu object allows you to simply define, draw response objects and group them by any criteria. Menu is just a response object, wrapped by `Menu` function and it gives access to `MenuItem`s. You can define a menu in any place in you code, but it's recommended to make it inside `startup` hook or at the top of plugin function.
+Menu object allows you to define and draw `Menu`s in a simple and powerful way. `Menu`s are objects, wrapped by a `Menu` constructor and they give access to `MenuItem`s. You can define a menu in any place in you code, but it's recommended to make it inside `startup` hook or at the top of plugin function.
 
-To define a `Menu` item call `addMenu` method with following parameters:
+To define a `Menu` item call `addMenu` method with the following parameters:
 
 **id** (_string_)
 > a unique menu identifier. It's used to access specific menu
