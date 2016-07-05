@@ -48,4 +48,4 @@ module.exports = kainBootstrap(pluginContext => {
 
 Which will output:
 
-[[https://github.com/likerRr/kain/blob/develop/docs/img/menu_append_all.png|alt=Menu append all image]]
+[[https://github.com/likerRr/kain/blob/master/docs/img/menu_append_all.png|alt=Menu append all image]]
