@@ -1,5 +1,3 @@
-## Bootstrapping
-
 To start use Kain you should put plugin's function as argument to `bootstrap` method, exported by Kain:
 
 ```javascript
@@ -13,3 +11,5 @@ module.exports = kainBootstrap(pluginContext => {
   return {startup};
 });
 ```
+
+After that Kain will automatically patch some of hooks such `search` and will add additional objects to `pluginContext`.
