@@ -47,4 +47,5 @@ module.exports = kainBootstrap(pluginContext => {
 ```
 
 Which will produce this:
+
 [[https://github.com/likerRr/kain/blob/wiki-images/menu_append_all.png|alt=Menu append all image]]
