@@ -4,7 +4,7 @@ Kain provides useful features to make developing of plugins more comfortable and
 
 ## Under the hood
 
-Kain wraps exported by plugin function by itself. Then it patches most used hooks like `search` and adds additional behavior to it. Sometimes it changes passed arguments providing extended way for doing usual things.
+Kain wraps exported by plugin function by itself. Then it patches most used hooks like `search` and adds additional behavior to them. Sometimes Kain changes passed arguments and provides extended way for doing usual things.
 
 ## Start
 
