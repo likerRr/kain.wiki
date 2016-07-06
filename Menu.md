@@ -63,11 +63,11 @@ Defines a menu with with items.
 
 #### Arguments
 
-`key` (_string|required_) - menu id
+`key` (_string | required_) - menu id
 
-`name` (_string|optional_) string - menu name. In another words it's the name of group of items. If not specified, then items will be added to the default group (plugin name).
+`name` (_string | optional_) string - menu name. In another words it's the name of group of items. If not specified, then items will be added to the default group (plugin name).
 
-`items` (_array[MenuItemScheme]|optional_) - items objects definition. Item is just a wrapper for hain's response object. It consists of almost the same parameters.
+`items` (_array[MenuItemScheme] | optional_) - items objects definition. Item is just a wrapper for hain's response object. It consists of almost the same parameters.
 
 #### Interfaces
 
