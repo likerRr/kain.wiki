@@ -58,9 +58,23 @@ API is represented using `typescript` notations. Legend: `:?` - optional paramet
 ***
 
 ```typescript
-addMenu(key: string, name: string, items: Array[MenuItemSchema])
+addMenu(key: string, name: string, items: Array[MenuItemScheme])
+```
 
-interface MenuItemSchema {
+Defines a menu with with items.
+
+#### Arguments
+
+`key` (_string|required_) - menu id
+
+`name` (_string|optional_) string - menu name. In another words it's the name of group of items. If not specified, then items will be added to the default group (plugin name).
+
+`items` (_array[MenuItemScheme]|optional_) - items objects definition. Item is just a wrapper for hain's response object. It consists of almost the same parameters.
+
+#### Interfaces
+
+```typescript
+interface MenuItemScheme {
   id: number;
   title?: string = '';
   desc?: string = '';
@@ -71,13 +85,5 @@ interface MenuItemSchema {
   icon:? string;
 }
 ```
-
-Defines a menu with with items.
-
-`key` - menu id
-
-`name` - menu name. In another words it's the name of group of items
-
-`items` - items objects definition. Item is just a wrapper for hain's response object. It consists of almost the same parameters.
 
 ***
