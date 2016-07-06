@@ -57,7 +57,7 @@ API is represented using `typescript` notations. Legend: `:?` - optional paramet
 
 ***
 
-#### `addMenu(key: string, name: string, items: Array[MenuItemScheme])`
+### `addMenu(key, name, items): void`
 
 Defines a menu with with items.
 
