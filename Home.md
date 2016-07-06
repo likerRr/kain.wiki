@@ -11,6 +11,6 @@ Kain wraps exported by plugin function by itself. Then it patches most used hook
 To start exploring Kain's features follow the list below and read the docs and see provided examples.
 
 1. [Bootstrapping](https://github.com/likerRr/kain/wiki/Bootstrapping)
-2. [Plugin context]()
+2. [Plugin context](https://github.com/likerRr/kain/wiki/Plugin-context)
 3. [Menu](https://github.com/likerRr/kain/wiki/component.menu)
-4. [Commands]()
+4. [Commander](https://github.com/likerRr/kain/wiki/component.commander)
