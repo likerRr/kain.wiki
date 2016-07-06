@@ -1,15 +1,15 @@
-Menu component allows you to define and draw [`Menu`](https://github.com/likerRr/kain/wiki/class.Menu)s in a simple and powerful way. `Menu`s are objects, wrapped by a `Menu` constructor and they give access to `MenuItem`s. You can define a menu in any place in you code, but it's recommended to make it inside `startup` hook or at the top of plugin function.
+Menu component allows you to define and draw [`Menu`](https://github.com/likerRr/kain/wiki/class.Menu)s in a simple and powerful way. Menus are objects, wrapped by a [`Menu`](https://github.com/likerRr/kain/wiki/class.Menu) constructor and they give access to [`MenuItem`](https://github.com/likerRr/kain/wiki/class.MenuItem)s. You can define a menu in any place in you code, but it's recommended to make it inside `startup` hook or at the top of plugin function.
 
-To define a `Menu` item call `addMenu` method with the following parameters:
+To define a menu call `addMenu` method with the following parameters:
 
-**id** (_string_)
+`id` (_string_)
 > a unique menu identifier. It's used to access specific menu
 
-**menuName** (_string_)
+`menuName` (_string_)
 > the name of a menu. It will be displayed as the header of menu group. Should be unique within a menu
 
-**itemsDefinition** (_array of objects_)
-> array of items definitions, which will produce `Item`s objects. Full list of parameters you can find at the `Item` page
+`itemsDefinition` (_array[MenuItemScheme]_)
+> array of items definitions, which will be wrapped by [`MenuItem`](https://github.com/likerRr/kain/wiki/class.MenuItem) constructor.
 
 Lets see how it works on example:
 
@@ -52,9 +52,6 @@ Which will output:
 
 ## API
 
-API is represented using `typescript` notations. Legend: `:?` - optional parameter, `=` - default value.
-
-
 ***
 
 ### `addMenu(key, name, items)`
@@ -71,7 +68,7 @@ Defines a menu with with items.
 
 #### Returns
 
-Returns `Menu` object.
+Returns [`Menu`](https://github.com/likerRr/kain/wiki/class.Menu) instance.
 
 #### Interfaces
 
