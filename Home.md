@@ -12,5 +12,5 @@ To start exploring Kain's features follow the list below and read the docs and s
 
 1. [Bootstrapping](https://github.com/likerRr/kain/wiki/Bootstrapping)
 2. [Plugin context]()
-3. [Menu]()
+3. [Menu](https://github.com/likerRr/kain/wiki/component.menu)
 4. [Commands]()
