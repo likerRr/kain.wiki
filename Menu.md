@@ -57,7 +57,7 @@ API is represented using `typescript` notations. Legend: `:?` - optional paramet
 
 ***
 
-### `addMenu(key, name, items): void`
+### `addMenu(key, name, items)`
 
 Defines a menu with with items.
 
@@ -68,6 +68,10 @@ Defines a menu with with items.
 `name` (_string | optional_) string - menu name. In another words it's the name of group of items. If not specified, then items will be added to the default group (plugin name).
 
 `items` (_array[MenuItemScheme] | optional_) - items objects definition. Item is just a wrapper for hain's response object. It consists of almost the same parameters.
+
+#### Returns
+
+Returns `Menu` object.
 
 #### Interfaces
 
