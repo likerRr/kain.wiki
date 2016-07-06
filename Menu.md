@@ -5,7 +5,7 @@ To define a `Menu` item call `addMenu` method with the following parameters:
 **id** (_string_)
 > a unique menu identifier. It's used to access specific menu
 
-**menuName** (_string)
+**menuName** (_string_)
 > the name of a menu. It will be displayed as the header of menu group. Should be unique within a menu
 
 **itemsDefinition** (_array of objects_)
@@ -80,9 +80,13 @@ interface MenuItemScheme {
   desc?: string = '';
   payload?: any;
   redirect?: string;
-  onExecute?: Function; // allows specify a callback function that will be called when user clicks/selects this menu item
+  onExecute?: OnExecuteCallback; // allows specify a callback function that will be called when user clicks/selects this menu item
   single?: boolean = false; // allows only one item be shown in response
   icon:? string;
+}
+
+interface OnExecuteCallback {
+ (): void;
 }
 ```
 
