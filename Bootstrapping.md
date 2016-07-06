@@ -12,4 +12,4 @@ module.exports = kainBootstrap(pluginContext => {
 });
 ```
 
-After that Kain will automatically patch some of hooks such `search` and will add additional objects to `pluginContext`.
+After that Kain will automatically patch some of hooks such `search` and will add additional objects to [`pluginContext`](https://github.com/likerRr/kain/wiki/Plugin-context).
