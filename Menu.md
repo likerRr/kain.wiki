@@ -49,3 +49,33 @@ module.exports = kainBootstrap(pluginContext => {
 Which will output:
 
 [[https://github.com/likerRr/kain/blob/master/docs/img/menu_append_all.png|alt=Menu append all image]]
+
+## API
+
+API is represented using `typescript` notations. Legend: `:?` - optional parameter, `=` - default value.
+
+
+***
+
+```typescript
+addMenu(key: string, name: string, items: Array[MenuItemSchema])
+
+interface MenuItemSchema {
+  id: number;
+  title?: string = '';
+  desc?: string = '';
+  payload?: any;
+  redirect?: string;
+  onExecute?: Function; // allows specify a callback function that will be called when user clicks/selects this menu item
+  single?: boolean = false; // allows only one item be shown in response
+  icon:? string;
+}
+```
+
+Defines a menu with with items.
+
+`key` - menu id
+`name` - menu name. In another words it's the name of group of items
+`items` - items objects definition. Item is just a wrapper for hain's response object. It consists of almost the same parameters.
+
+***
