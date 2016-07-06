@@ -75,7 +75,9 @@ interface MenuItemSchema {
 Defines a menu with with items.
 
 `key` - menu id
+
 `name` - menu name. In another words it's the name of group of items
+
 `items` - items objects definition. Item is just a wrapper for hain's response object. It consists of almost the same parameters.
 
 ***
