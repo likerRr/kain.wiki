@@ -80,7 +80,7 @@ interface MenuItemScheme {
   payload?: any;
   redirect?: string;
   onExecute?: OnExecuteCallback; // allows specify a callback function that will be called when user clicks/selects this menu item
-  single?: boolean = false; // allows only one item be shown in response
+  single?: boolean = false; // allows only one item to be shown in response
   icon:? string;
 }
 
