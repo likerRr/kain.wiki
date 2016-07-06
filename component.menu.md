@@ -90,3 +90,45 @@ interface OnExecuteCallback {
 ```
 
 ***
+
+### `getMenu(key)`
+
+Returns added menu object by key
+
+#### Arguments
+
+`key` (_string | required_) - menu id
+
+#### Returns
+
+Returns [`Menu`](https://github.com/likerRr/kain/wiki/class.Menu) instance.
+
+***
+
+### `removeMenu(key)`
+
+Removes menu by id from menu component.
+
+#### Arguments
+
+`key` (_string | required_) - menu id
+
+#### Returns
+
+Returns array of [`Menu`](https://github.com/likerRr/kain/wiki/class.Menu) objects left in menu component.
+
+***
+
+### `getMenuItem(executeId)`
+
+Returns `MenuItem` instance by specified path
+
+#### Arguments
+
+`executeId` (_string | required_) - path `menuId.menuItemId` to menu item, that's in the menu. 
+
+#### Returns
+
+Returns [`MenuItem`](https://github.com/likerRr/kain/wiki/class.MenuItem) instance.
+
+***
