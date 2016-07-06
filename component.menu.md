@@ -115,7 +115,7 @@ Removes menu by id from menu component.
 
 #### Returns
 
-Returns array of [`Menu`](https://github.com/likerRr/kain/wiki/class.Menu) objects left in menu component.
+Returns array of remaining [`Menu`](https://github.com/likerRr/kain/wiki/class.Menu) objects in menu component.
 
 ***
 
