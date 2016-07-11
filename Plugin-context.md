@@ -1,7 +1,7 @@
 Kain adds some additional methods to plugin context:
 
-1. [`menu`](https://github.com/likerRr/kain/wiki/component.menu)
-2. [`commander`](https://github.com/likerRr/kain/wiki/component.commander)
+1. [`menu`](https://github.com/likerRr/kain/wiki/plugin.menu)
+2. [`commander`](https://github.com/likerRr/kain/wiki/plugin.commander)
 
 ```javascript
 let kainBootstrap = require('./kain').bootstrap;
