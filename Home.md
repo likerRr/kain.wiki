@@ -14,3 +14,4 @@ To start exploring Kain's features follow the list below and read the docs and s
 2. [Plugin context](https://github.com/likerRr/kain/wiki/Plugin-context)
  * [Menu](https://github.com/likerRr/kain/wiki/component.menu)
  * [Commander](https://github.com/likerRr/kain/wiki/component.commander)
+3. [Response](https://github.com/likerRr/kain/wiki/object.response)
