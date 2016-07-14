@@ -52,8 +52,6 @@ Which will output:
 
 ## API
 
-***
-
 ### `addMenu(key, name, items)`
 
 Defines a menu with with items.
