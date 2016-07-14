@@ -2,8 +2,6 @@ Menu item provides a wrapper for [response object](https://github.com/likerRr/ka
 
 ## API
 
-***
-
 ### `setPayload(payload)`
 
 Sets a payload for the menu item. Since it's preferred to define a menu outside of [`search`](https://github.com/appetizermonster/hain/blob/master/docs/search-result.md) method, you need a way to set a payload dynamically and the `setPayload` is the best choice.
