@@ -1,4 +1,4 @@
-Menu item provides a wrapper for [response object](https://github.com/likerRr/kain/wiki/object.Response) and gives ability to add on execution function and other useful methods. This is an easiest way of bootstrapping the response. You can get access to menu item through the [menu](https://github.com/likerRr/kain/wiki/plugin.menu) component.
+Menu item provides a wrapper for [response object](https://github.com/likerRr/kain/wiki/object.Response) and gives ability to add on execution function and other useful methods. This is an easiest way of bootstrapping the response. You can get access to menu item through the [menu](https://github.com/likerRr/kain/wiki/plugin.menu) component. This way `Menu` and `MenuItem`s help you to define responses in a single place (e.g. `startup` hook) and have access to them within `search` and `execute` hooks through `Menu`s API.
 
 ## API
 
@@ -33,5 +33,3 @@ function execute(id, payload) {
   }
 }
 ```
-
-This way `Menu` and `MenuItem`s help you to define responses in a single place (e.g. `startup` hook) and have access to them within `search` and `execute` hooks through `Menu`s API.
