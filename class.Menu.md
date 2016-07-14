@@ -2,8 +2,6 @@ Menu instance provides access and manipulation with its items. You can get menu 
 
 ## API
 
-***
-
 ### `append(exclude, ...onlyItems)`
 ### `append(...onlyItems)`
 ### `append()`
