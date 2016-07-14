@@ -4,8 +4,6 @@ In addition to existing `add`, `remove` methods Kain adds more flexibility to re
 
 ## API
 
-***
-
 ### `add(result)`
 ### `add(results)`
 
