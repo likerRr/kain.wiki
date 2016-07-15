@@ -123,7 +123,7 @@ Returns `MenuItem` instance by specified path
 
 #### Arguments
 
-`executeId` (_string | required_) - path `menuId.menuItemId` to menu item, that's in the menu. 
+`executeId` (_string | required_) - path '<menuId>.<menuItemId>' to menu item, that's in the menu. 
 
 #### Returns
 
