@@ -12,6 +12,7 @@ Hooks default Hain' `add` and make internal calls to it. Under the hood Kain's `
 #### Arguments
 
 `result` (_SearchResult | required_)
+
 `results` (_SearchResult[] | required_) - [SearchResult](https://github.com/appetizermonster/hain/blob/master/docs/search-result.md) objects
 
 #### Returns
@@ -27,6 +28,7 @@ Allows to draw big lists smoothly. There is a significant delay when Hain is try
 #### Arguments
 
 `results` (_SearchResult[] | required_) - [SearchResult](https://github.com/appetizermonster/hain/blob/master/docs/search-result.md) objects
+
 `onAddFinishedCallback(item: SearchResult, index: number)` (_Function | required_) - function that calls every time when a single result is added to the response. Function accepts response object and it's index as arguments.
 
 ***
@@ -47,6 +49,7 @@ response.add({
 #### Arguments
 
 `title` (_string: 'Loading...' | optional_) - A title of the loader
+
 `desc` (_string: '' | optional_) - A description of the loader
 
 ***
@@ -64,6 +67,7 @@ Adds error result to the response. It prevents further calls to `add` method, un
 #### Arguments
 
 `message` (_string | required_) - An erorr title message
+
 `icon` (_string: 'fa-exclamation-circle' | optional_) - An icon that is displayed at the left from the message
 
 ***
