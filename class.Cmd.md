@@ -2,22 +2,24 @@
 
 ## API
 
-### `append(exclude, ...onlyItems)`
-### `append(...onlyItems)`
-### `append()`
+### `isEmpty()`
 
-Appends menu items (every or some) to the [response](https://github.com/likerRr/kain/wiki/object.Response). See `addItem` method definition to know how to add menu items.
+Returns true when query is empty (user didn't input anything).
+
+***
+
+### `is(commandName)`
+
+Returns true if query matches the command name (start from beginning).
 
 #### Arguments
 
-`exclude` (_boolean | optional_) - if true, will exclude listed in `onlyItems` items and appends all the rest.
-`onlyItems` (_string[] | optional_)
-`onlyItems` (_string, ...string | optional_) - items' ids to add to [response](https://github.com/likerRr/kain/wiki/object.Response).
+`commandName` (_string | required_) - name of the registered command.
 
-If no arguments were provided then all the items will be added to [response](https://github.com/likerRr/kain/wiki/object.Response).
+***
 
-#### Returns
+### `query`
 
-Self.
+Property represents a trimmed query followed by command name. If no command was found then it will store the whole query.
 
 ***
