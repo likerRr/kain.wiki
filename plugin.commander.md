@@ -46,7 +46,6 @@ Register a command named `commandName` that can be referred in `search` hook as 
 #### Arguments
 
 `commandName` (_string | required_) - command name
-
 `options` (_object | optional_) - set of options that define how to parse the command. **NOT IMPLEMENTED YET**
 
 ***
